@@ -1,5 +1,9 @@
 # 🏦 Bank Sentiment Analysis & Intelligence Dashboard
 
+## Output Datasets
+Please find the cleaned dataset in data/processed/cleaned_data.csv
+Please find the classified dataset in data/processed/classified_data.csv
+
 ## 📌 Project Overview
 
 This project focuses on analyzing financial news articles in the BFSI (Banking, Financial Services, and Insurance) domain and classifying them into structured business drivers using Large Language Models (LLMs).
