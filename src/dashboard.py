@@ -9,7 +9,7 @@ from pathlib import Path
 # ----------------------------
 st.set_page_config(page_title="Bank Sentiment Dashboard", layout="wide")
 
-st.title("🏦 Bank Sentiment Analysis Dashboard")
+st.title("Sentiment Analysis Dashboard")
 st.write("Explore sentiment drivers, categories, and reasons behind classification")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
